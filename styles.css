@@ -41,11 +41,15 @@ nav {
 }
 
 .nav-logo {
-    font-size: 22px;
-    font-weight: 800;
-    letter-spacing: 3px;
-    color: var(--white);
     text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo-img {
+    height: 44px;
+    width: auto;
+    border-radius: 4px;
 }
 
 .nav-links {
@@ -325,11 +329,11 @@ footer p {
     font-size: 13px;
 }
 
-footer .footer-logo {
-    font-size: 14px;
-    font-weight: 800;
-    letter-spacing: 3px;
-    color: var(--white);
+.footer-logo-img {
+    height: 36px;
+    width: auto;
+    border-radius: 3px;
+    opacity: 0.85;
 }
 
 /* MOBILE */
